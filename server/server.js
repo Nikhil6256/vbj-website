@@ -18,8 +18,8 @@ const app = express();
 
 // CORS — allow Vite dev server
 app.use(cors({
-    // ⚠️ PRODUCTION: Replace 'https://yourdomain.com' with your actual GoDaddy domain
-    origin: ['http://localhost:5173', 'http://localhost:4173', 'http://127.0.0.1:5173', 'https://yourdomain.com'],
+    // CORS — allow dev servers and production domain
+    origin: ['http://localhost:5173', 'http://localhost:4173', 'http://127.0.0.1:5173', 'https://vbjbuildingchemicals.com', 'https://www.vbjbuildingchemicals.com'],
     methods: ['GET', 'POST'],
     credentials: true
 }));
